@@ -1,0 +1,9 @@
+{
+  "$comment": "Machine-readable source of truth. Statuses: proposed -> story_drafted -> spec_approved -> building -> verifying -> validated -> merged -> released (plus blocked, rejected). Entries are never deleted; statuses never move backward except via /converge with CEO decision logged in PROGRESS.md. See factory/specs/README.md for the entry schema.",
+  "product": {
+    "name": null,
+    "incepted": null,
+    "current_version": "0.0.0"
+  },
+  "features": []
+}
